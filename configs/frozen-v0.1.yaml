@@ -1,0 +1,69 @@
+games:
+  kuhn_poker:
+    cfr_iterations: 2000
+    observation_counts: [0, 10, 25, 50]
+  leduc_poker:
+    cfr_iterations: 250
+    observation_counts: [0, 10, 25, 50]
+
+seeds: [11, 23, 47]
+risk_budgets: [0.05, 0.20]
+opponents: [aggressive, passive, loose, tight]
+evaluation_opponents:
+  mix_01:
+    aggressive: 0.40133135
+    passive: 0.00955151
+    loose: 0.06380063
+    tight: 0.52531651
+  mix_02:
+    aggressive: 0.00142192
+    passive: 0.08391637
+    loose: 0.80053514
+    tight: 0.11412657
+  mix_03:
+    aggressive: 0.03367906
+    passive: 0.24968092
+    loose: 0.64956738
+    tight: 0.06707265
+  mix_04:
+    aggressive: 0.18593557
+    passive: 0.02532511
+    loose: 0.36531302
+    tight: 0.42342630
+  mix_05:
+    aggressive: 0.00036302
+    passive: 0.01511416
+    loose: 0.98041248
+    tight: 0.00411034
+  mix_06:
+    aggressive: 0.43289623
+    passive: 0.12491658
+    loose: 0.38770564
+    tight: 0.05448154
+  mix_07:
+    aggressive: 0.00075355
+    passive: 0.72358804
+    loose: 0.17294555
+    tight: 0.10271285
+  mix_08:
+    aggressive: 0.17819848
+    passive: 0.59822915
+    loose: 0.21365086
+    tight: 0.00992151
+
+# The eight mixtures above were sampled once before evaluation from
+# Dirichlet(alpha=[0.6, 0.6, 0.6, 0.6]) with NumPy seed 20260714.
+evaluation_population_seed: 20260714
+evaluation_population_dirichlet_alpha: 0.6
+
+observation_mode: full-audit
+posterior_prior: 1.0
+catalog_strength: 1.2
+catalog_archetype_weight: 0.65
+actual_archetype_weight: 0.85
+max_hands_per_observation: 10
+safe_search_tolerance: 0.005
+safe_search_max_iterations: 10
+bootstrap_seed: 20260714
+safe_search_audit_points: 33
+run_status: frozen-local-evaluation-v0.1

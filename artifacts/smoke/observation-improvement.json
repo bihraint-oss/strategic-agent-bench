@@ -1,0 +1,20 @@
+[
+  {
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 17,
+    "ci_confidence": 0.95,
+    "gain_delta_ci_high": 0.0,
+    "gain_delta_ci_low": -0.0032404167075241463,
+    "gain_delta_mean": -0.0016202083537620732,
+    "game": "kuhn_poker",
+    "high_gain_mean": 0.04727385928061609,
+    "high_observations": 10,
+    "low_gain_mean": 0.04889406763437816,
+    "low_observations": 0,
+    "matched_pair_count": 4,
+    "method": "safe_posterior_br",
+    "opponent_count": 2,
+    "relative_improvement_percent": -3.313711524019082,
+    "risk_budget": 0.05
+  }
+]

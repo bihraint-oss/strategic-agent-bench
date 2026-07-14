@@ -1,0 +1,110 @@
+{
+  "benchmark_elapsed_seconds": 0.12833533296361566,
+  "claim_gate_passed": false,
+  "clean_before_run": null,
+  "config": {
+    "actual_archetype_weight": 0.85,
+    "bootstrap_seed": 17,
+    "catalog_archetype_weight": 0.65,
+    "catalog_strength": 1.2,
+    "games": {
+      "kuhn_poker": {
+        "cfr_iterations": 100,
+        "observation_counts": [
+          0,
+          10
+        ]
+      }
+    },
+    "max_hands_per_observation": 5,
+    "observation_mode": "full-audit",
+    "opponents": [
+      "aggressive",
+      "passive"
+    ],
+    "posterior_prior": 1.0,
+    "risk_budgets": [
+      0.05
+    ],
+    "safe_search_max_iterations": 16,
+    "safe_search_tolerance": 0.001,
+    "seeds": [
+      17
+    ]
+  },
+  "config_sha256": "416bb8467255e16fbcaf8331440b6f70cd61019908afe31d6b3dc6d996ce5904",
+  "environment": {
+    "open_spiel": "2.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.12",
+    "strategic_agent_bench": "0.1.0"
+  },
+  "evaluation_opponents": {
+    "aggressive": {
+      "aggressive": 1.0
+    },
+    "passive": {
+      "passive": 1.0
+    }
+  },
+  "games": {
+    "kuhn_poker": {
+      "cfr_exploitability": 0.0011944041011116846,
+      "cfr_iterations": 100,
+      "cfr_nash_conv": 0.002388808202223369,
+      "observation_counts": [
+        0,
+        10
+      ],
+      "risk_budgets": [
+        0.05
+      ]
+    }
+  },
+  "observation_audit": [
+    {
+      "available_observations": 50,
+      "game": "kuhn_poker",
+      "hands": 50,
+      "mode": "full-audit",
+      "opponent": "aggressive",
+      "seat": 0,
+      "seed": 17
+    },
+    {
+      "available_observations": 55,
+      "game": "kuhn_poker",
+      "hands": 50,
+      "mode": "full-audit",
+      "opponent": "aggressive",
+      "seat": 1,
+      "seed": 17
+    },
+    {
+      "available_observations": 50,
+      "game": "kuhn_poker",
+      "hands": 50,
+      "mode": "full-audit",
+      "opponent": "passive",
+      "seat": 0,
+      "seed": 17
+    },
+    {
+      "available_observations": 75,
+      "game": "kuhn_poker",
+      "hands": 50,
+      "mode": "full-audit",
+      "opponent": "passive",
+      "seat": 1,
+      "seed": 17
+    }
+  ],
+  "row_count": 40,
+  "run_head": null,
+  "safe_search": {
+    "audit_points": 17,
+    "max_iterations": 16,
+    "tolerance": 0.001
+  },
+  "status": "development-pilot"
+}

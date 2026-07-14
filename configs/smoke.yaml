@@ -1,0 +1,18 @@
+games:
+  kuhn_poker:
+    cfr_iterations: 100
+    observation_counts: [0, 10]
+
+seeds: [17]
+risk_budgets: [0.05]
+opponents: [aggressive, passive]
+observation_mode: full-audit
+posterior_prior: 1.0
+catalog_strength: 1.2
+catalog_archetype_weight: 0.65
+actual_archetype_weight: 0.85
+max_hands_per_observation: 5
+safe_search_tolerance: 0.001
+safe_search_max_iterations: 16
+bootstrap_seed: 17
+

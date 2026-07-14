@@ -1,0 +1,58 @@
+{
+  "checks": {
+    "expected_matrix_coverage": {
+      "actual_unique_valid_key_count": 40,
+      "details_truncated": false,
+      "expected_unique_row_count": 40,
+      "invalid_key_row_count": 0,
+      "missing_count": 0,
+      "missing_keys": [],
+      "passed": true,
+      "unexpected_count": 0,
+      "unexpected_keys": []
+    },
+    "finite_numeric_data": {
+      "invalid_integral_by_column": {},
+      "missing_identifier_by_column": {},
+      "non_finite_by_column": {},
+      "passed": true
+    },
+    "manifest_config_hash": {
+      "manifest_config_sha256": null,
+      "passed": true,
+      "reason": "policy manifest was not supplied",
+      "skipped": true
+    },
+    "metadata_config_hash": {
+      "computed_config_sha256": "416bb8467255e16fbcaf8331440b6f70cd61019908afe31d6b3dc6d996ce5904",
+      "passed": true,
+      "recorded_config_sha256": "416bb8467255e16fbcaf8331440b6f70cd61019908afe31d6b3dc6d996ce5904"
+    },
+    "metadata_row_count": {
+      "actual_row_count": 40,
+      "passed": true,
+      "recorded_row_count": 40
+    },
+    "required_columns": {
+      "missing_columns": [],
+      "passed": true
+    },
+    "safe_budget_compliance": {
+      "details_truncated": false,
+      "max_excess": -5.563698638595682e-05,
+      "passed": true,
+      "safe_row_count": 16,
+      "tolerance": 1e-10,
+      "violation_count": 0,
+      "violations": []
+    },
+    "unique_matrix_keys": {
+      "duplicate_excess_row_count": 0,
+      "duplicate_key_count": 0,
+      "duplicate_keys": [],
+      "passed": true
+    }
+  },
+  "evaluation_integrity_passed": true,
+  "scope": "local_evaluation_integrity"
+}

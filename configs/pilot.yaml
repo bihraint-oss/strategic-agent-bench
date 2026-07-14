@@ -1,0 +1,14 @@
+games:
+  kuhn_poker:
+    cfr_iterations: 2000
+    observation_counts: [0, 10, 25, 50, 100]
+  leduc_poker:
+    cfr_iterations: 250
+    observation_counts: [0, 10, 25, 50]
+
+seeds: [11, 23, 47]
+risk_budgets: [0.01, 0.05, 0.10]
+posterior_prior: 1.0
+catalog_strength: 1.2
+max_hands_per_observation: 25
+

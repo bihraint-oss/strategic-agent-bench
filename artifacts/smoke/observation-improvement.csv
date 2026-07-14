@@ -1,0 +1,2 @@
+game,method,low_observations,high_observations,risk_budget,matched_pair_count,opponent_count,ci_confidence,bootstrap_samples,bootstrap_seed,low_gain_mean,high_gain_mean,gain_delta_mean,gain_delta_ci_low,gain_delta_ci_high,relative_improvement_percent
+kuhn_poker,safe_posterior_br,0,10,0.05,4,2,0.95,2000,17,0.0488940676344,0.0472738592806,-0.00162020835376,-0.00324041670752,0,-3.31371152402

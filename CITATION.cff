@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the software release."
+title: "Strategic Agent Bench"
+type: software
+version: 0.1.0
+date-released: 2026-07-14
+authors:
+  - family-names: Gu
+    given-names: Chengze
+license: Apache-2.0
+keywords:
+  - multi-agent systems
+  - imperfect-information games
+  - exploitability
+  - opponent modelling
+  - OpenSpiel
+

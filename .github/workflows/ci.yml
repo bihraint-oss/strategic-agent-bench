@@ -8,12 +8,11 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v8
         with:
           python-version: "3.12"
       - run: uv sync --extra dev
       - run: uv run ruff check .
       - run: uv run pytest --cov=strategic_bench --cov-report=term-missing
       - run: uv run strategic-bench smoke
-

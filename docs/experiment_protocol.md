@@ -1,6 +1,6 @@
 # Frozen-evaluation protocol
 
-Status: **frozen local evaluation complete; remote CI and release pending**  
+Status: **frozen evaluation, GitHub CI, and v0.1.0 release complete**
 Protocol version: `0.1`  
 Primary implementation: OpenSpiel 2.0
 
@@ -118,7 +118,7 @@ A homepage or résumé performance statement requires all of the following:
 7. one-command `reproduce_small` and exact artifact recomputation; and
 8. regenerated artifacts using the current audited path search and unrestricted oracle-gain semantics.
 
-Until remote CI and the versioned release complete, README language must distinguish the passed local evaluation gate from the still-pending publication gate.
+Publication claims must link the frozen report, CI, versioned release, and limitations rather than quoting an isolated point estimate.
 
 ## Known limitations
 

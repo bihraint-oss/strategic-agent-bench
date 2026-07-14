@@ -1,6 +1,6 @@
 # Frozen v0.1 evaluation report
 
-Status: **local evaluation integrity passed; remote CI and release pending**  
+Status: **local integrity and GitHub CI passed; published in v0.1.0**
 Run commit: `55086b26e7008824b26c052d081ea6742f0091e2`  
 Implementation commit: `a8963bb339ba267713151ed64dc539892f6e9784`  
 Config SHA-256: `d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355c`
@@ -10,6 +10,8 @@ Config SHA-256: `d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355
 Fifty centralized-log observations improved the risk-bounded posterior response over the zero-observation prior in all four pre-specified game × risk-budget cells. Point improvements in mean gain over CFR+ ranged from **38.0% to 75.5%**. Every paired opponent-clustered 95% interval for the absolute 0-to-50 change was above zero.
 
 The evaluation contains 3,072 normalized rows over eight frozen simulated opponent mixtures, both seats, three observation seeds, four observation counts, two risk budgets, and two games. The benchmark phase took 363.97 seconds on the recorded local environment.
+
+`metadata.json` records `claim_gate_passed: false` because it was written during the clean pre-publication run. The later external CI and release evidence is recorded in the repository-level [`CLAIM_GATE.md`](../../CLAIM_GATE.md) rather than mutating the frozen metadata.
 
 ### H1 — value at 50 observations
 

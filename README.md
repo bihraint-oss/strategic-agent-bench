@@ -1,5 +1,9 @@
 # Strategic Agent Bench
 
+[![CI](https://github.com/bihraint-oss/strategic-agent-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/bihraint-oss/strategic-agent-bench/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/bihraint-oss/strategic-agent-bench)](https://github.com/bihraint-oss/strategic-agent-bench/releases)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 **Exact best-response safety gaps, opponent adaptation, and risk–reward evaluation for agents in imperfect-information games.**
 
 This repository asks a narrower and harder question than “does the agent win a few poker hands?”:
@@ -10,7 +14,7 @@ The first release uses OpenSpiel's Kuhn and Leduc poker game trees. It compares 
 
 ## Claim status
 
-The frozen v0.1 local evaluation and integrity gate passed. Remote CI and the versioned release are still pending. Numbers under `artifacts/pilot/` remain development diagnostics; only `artifacts/frozen-v0.1/` is claim-bearing.
+Frozen v0.1 passed the local integrity gate and GitHub CI. The claim-bearing run source, raw rows, checksums, and complete report are published; numbers under `artifacts/pilot/` remain development diagnostics.
 
 ## Evaluation contract
 

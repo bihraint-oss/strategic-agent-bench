@@ -1,0 +1,121 @@
+{
+  "config_sha256": "d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355c",
+  "evaluation_population": {
+    "dirichlet_alpha": 0.6,
+    "mixture_weights": {
+      "mix_01": {
+        "aggressive": 0.40133135,
+        "loose": 0.06380063,
+        "passive": 0.00955151,
+        "tight": 0.52531651
+      },
+      "mix_02": {
+        "aggressive": 0.00142192,
+        "loose": 0.80053514,
+        "passive": 0.08391637,
+        "tight": 0.11412657
+      },
+      "mix_03": {
+        "aggressive": 0.0336790596632094,
+        "loose": 0.6495673735043264,
+        "passive": 0.24968091750319085,
+        "tight": 0.06707264932927351
+      },
+      "mix_04": {
+        "aggressive": 0.18593557,
+        "loose": 0.36531302,
+        "passive": 0.02532511,
+        "tight": 0.4234263
+      },
+      "mix_05": {
+        "aggressive": 0.00036302,
+        "loose": 0.98041248,
+        "passive": 0.01511416,
+        "tight": 0.00411034
+      },
+      "mix_06": {
+        "aggressive": 0.4328962343289623,
+        "loose": 0.3877056438770564,
+        "passive": 0.1249165812491658,
+        "tight": 0.0544815405448154
+      },
+      "mix_07": {
+        "aggressive": 0.0007535500075355001,
+        "loose": 0.17294555172945553,
+        "passive": 0.7235880472358805,
+        "tight": 0.10271285102712852
+      },
+      "mix_08": {
+        "aggressive": 0.17819848,
+        "loose": 0.21365086,
+        "passive": 0.59822915,
+        "tight": 0.00992151
+      }
+    },
+    "seed": 20260714
+  },
+  "games": {
+    "kuhn_poker": {
+      "catalog_sha256": {
+        "aggressive": "182febe08346d2588e048e6e659a02f68317080d9b9ad83566db7764793146bb",
+        "loose": "5792f8e28179459c80ba572b4452f41d309c03dbeadbc166191623fcf8f7dce2",
+        "passive": "8cbe3e825d70b67109a8086050401ae278b116ee224114032a7a86c2a972b4d9",
+        "tight": "36c7d20342a50acd6f5beecb453f11c69689572701591cc75208f11fae4e3898",
+        "uniform": "a1e4eddaad52e4f3ec1921c0f3fd5ad0bb19a259f675fee75c84b6c943d27e4e"
+      },
+      "cfr_iterations": 2000,
+      "equilibrium_sha256": "f8b4f9340a5ffca468806ae16a0445a649e92e957a8bfa5721a19a3c4d102ab5",
+      "evaluation_component_sha256": {
+        "aggressive": "bb162e2eb68f672dfc43f662cdded482f8013edc873507550721c1d555bc7546",
+        "loose": "28f2e06b3f02c372624016fcc1dfd78b505ca94f4f1840fc4a73a1779d3da480",
+        "passive": "7a67702ec7b165e4fbd18e1fed96facf5a6487cc180652d9ce3cc79a8e0d41d6",
+        "tight": "4f8a986eda1946f89b842c3c8a4d566972f5fb93e42fb0445d039780a0c0c408"
+      },
+      "evaluation_sha256": {
+        "mix_01": "0de663a50613c4fe919417d572c7fa7cb9ba1c91627b68cc26096f54da7138f1",
+        "mix_02": "08d551aca9cf310a7d0c6b9fbc0d9beb6ff2124d9a09564697a3b5d45cdf3ade",
+        "mix_03": "e52cfaef4a060abc5c4c8de333a4bcfbef27d239a8905a54a0b6b22bee6af833",
+        "mix_04": "d77cd19efed96545e582c2baf9ed907a6f63cbb95d610b8fae2a87a8650f651a",
+        "mix_05": "56fb3bfc95d700e9dfd4f49535f540f98f97b09f89943a0b44d58a1dacef0660",
+        "mix_06": "e7c085f1bb404f4a8dc0ada4f299c698e7da3507b55fc72f70ef21bd5b97ca9f",
+        "mix_07": "89bac358ce1a1fbf1b08fe6d95c7bd820cd98b41a6c90bdc1ea7e7a753c694f2",
+        "mix_08": "d44161211fe6dd307d890fb4551c8d1a6dfcf573169439cd7077b921d64136a9"
+      }
+    },
+    "leduc_poker": {
+      "catalog_sha256": {
+        "aggressive": "c79b66cf9c654a336f2aa7008a8b6fd02fe0524fda39995e8237c17c9de2ca59",
+        "loose": "d5dbff0ca1fe8721139a32d235b2bf184b30fad9b4f7d1bca3c462f4a4f51355",
+        "passive": "d99006ff59c71a41f6a8e404a6b9b73a9392ef78b466ca5d9e8521a4171550fc",
+        "tight": "4c0828e7e3646bf43f9598cbfe69beea8ce0cf75ea7ac8ddbc8cbf3f6a040d65",
+        "uniform": "45682740eaa7d106e49595f40fd4ef276ccc156de76f04291fd639bcd3e6f973"
+      },
+      "cfr_iterations": 250,
+      "equilibrium_sha256": "bf782ae967af9ebd6f0413c71f1cefbb83f9ee29a97e608f67a7cebabe72c264",
+      "evaluation_component_sha256": {
+        "aggressive": "4bb5c1cc93e358481d733491a4b31a99833096447032ebe7c07c2ed98f14d296",
+        "loose": "d220644a26030afe6f5533b3cf4acba89ac91d7802d6ec0231ce96e7cea98d12",
+        "passive": "7bc08ee16f72513ca1a1f885eee12bdb1ac9a0efd3ee3ba154ce291e4cdb8222",
+        "tight": "3e5d86e3652e690b8ba943527b094eb2e92b74b6791ae1df586c6ffd3337fe2d"
+      },
+      "evaluation_sha256": {
+        "mix_01": "fb1bb269b05cea26aee27de562d2c24fa4c1417e3bb92141271790d7af67d238",
+        "mix_02": "500a95425db38e7da58d9f83aa1743fa92973d8c4b529156bca284424c70b9b7",
+        "mix_03": "be508ecfa20507f6425185336e2df5298171276544c97669419b3e8163ad305e",
+        "mix_04": "312d0625db96e2f411831d957b3bc48b5db8186036dfc13844b6e13a05e2cb37",
+        "mix_05": "56dbf308f2fb2c57f4cbac99f680fc93f8a34066f1ccc04e6a522747baae137f",
+        "mix_06": "48c9af760c2e4adf4f3e7deb4d1c7979149283007f172e4767c9fb11e31bf6e3",
+        "mix_07": "428fe3d8f5570e713f0881aa9e53e809d8d1517d13452b56eaff9425d44f41d8",
+        "mix_08": "be3bcf377f0c61368603c507a252bb3f2d79d866743d6f6393867ab7da2d764f"
+      }
+    }
+  },
+  "implementation_revision": "a8963bb339ba267713151ed64dc539892f6e9784",
+  "manifest_version": 2,
+  "open_spiel": "2.0",
+  "source_revision": "a8963bb339ba267713151ed64dc539892f6e9784",
+  "supported_seats": [
+    0,
+    1
+  ]
+}

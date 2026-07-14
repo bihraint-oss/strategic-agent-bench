@@ -8,7 +8,7 @@
 
 This repository asks a narrower and harder question than “does the agent win a few poker hands?”:
 
-> How much value can an adaptive policy extract from a non-equilibrium opponent while retaining a measured worst-case safety budget?
+> How much value can an adaptive policy extract from a non-equilibrium opponent while keeping its incremental security gap, measured relative to the same finite-iteration CFR+ reference, inside a declared budget?
 
 The first release uses OpenSpiel's Kuhn and Leduc poker game trees. It compares an approximate-equilibrium CFR+ policy, posterior and perfect-information best responses, and risk-constrained response paths. Every reported policy is evaluated over the complete game tree; sampled hands are used only to learn the opponent model.
 

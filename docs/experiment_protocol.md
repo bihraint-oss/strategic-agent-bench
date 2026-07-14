@@ -1,7 +1,7 @@
 # Frozen-evaluation protocol
 
-Status: **candidate configuration prepared; frozen run and release pending**  
-Protocol version: `0.1-draft`  
+Status: **frozen local evaluation complete; remote CI and release pending**  
+Protocol version: `0.1`  
 Primary implementation: OpenSpiel 2.0
 
 ## Research question
@@ -45,6 +45,8 @@ The returned policy is verified against the exact game tree and must satisfy `se
 - **H4 — trade-off:** `posterior_br` gains more against some opponents but has a larger worst-case security gap than the matched safe response.
 
 H1 and H2 are evaluated separately for all four pre-specified `(game, risk_budget)` cells: Kuhn/0.05, Kuhn/0.20, Leduc/0.05, and Leduc/0.20. No post-run cell selection or cross-game aggregate is claim-bearing. A cell supports H1 only when its opponent-clustered 95% interval for gain at 50 observations lies above zero; it supports H2 only when the paired 0-to-50 gain-delta interval lies above zero. Every cell is reported whether supported, inconclusive, or contradicted. H3 is an implementation invariant and must pass before any result is released.
+
+The frozen run supported H1 and H2 in all four cells and passed H3 with zero violations. Exact estimates, intervals, provenance, and limitations are reported in [`artifacts/frozen-v0.1/REPORT.md`](../artifacts/frozen-v0.1/REPORT.md).
 
 ## Games and solver baseline
 
@@ -116,7 +118,7 @@ A homepage or résumé performance statement requires all of the following:
 7. one-command `reproduce_small` and exact artifact recomputation; and
 8. regenerated artifacts using the current audited path search and unrestricted oracle-gain semantics.
 
-Until then, README language is limited to “benchmark implemented; frozen evaluation in progress.”
+Until remote CI and the versioned release complete, README language must distinguish the passed local evaluation gate from the still-pending publication gate.
 
 ## Known limitations
 

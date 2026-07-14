@@ -1,0 +1,59 @@
+{
+  "checks": {
+    "expected_matrix_coverage": {
+      "actual_unique_valid_key_count": 3072,
+      "details_truncated": false,
+      "expected_unique_row_count": 3072,
+      "invalid_key_row_count": 0,
+      "missing_count": 0,
+      "missing_keys": [],
+      "passed": true,
+      "unexpected_count": 0,
+      "unexpected_keys": []
+    },
+    "finite_numeric_data": {
+      "invalid_integral_by_column": {},
+      "missing_identifier_by_column": {},
+      "non_finite_by_column": {},
+      "passed": true
+    },
+    "manifest_config_hash": {
+      "computed_config_sha256": "d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355c",
+      "manifest_config_sha256": "d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355c",
+      "metadata_config_sha256": "d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355c",
+      "passed": true,
+      "skipped": false
+    },
+    "metadata_config_hash": {
+      "computed_config_sha256": "d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355c",
+      "passed": true,
+      "recorded_config_sha256": "d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355c"
+    },
+    "metadata_row_count": {
+      "actual_row_count": 3072,
+      "passed": true,
+      "recorded_row_count": 3072
+    },
+    "required_columns": {
+      "missing_columns": [],
+      "passed": true
+    },
+    "safe_budget_compliance": {
+      "details_truncated": false,
+      "max_excess": -1.1346451070731733e-05,
+      "passed": true,
+      "safe_row_count": 1536,
+      "tolerance": 1e-10,
+      "violation_count": 0,
+      "violations": []
+    },
+    "unique_matrix_keys": {
+      "duplicate_excess_row_count": 0,
+      "duplicate_key_count": 0,
+      "duplicate_keys": [],
+      "passed": true
+    }
+  },
+  "evaluation_integrity_passed": true,
+  "scope": "local_evaluation_integrity"
+}

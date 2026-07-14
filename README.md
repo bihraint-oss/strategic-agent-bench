@@ -10,7 +10,7 @@ The first release uses OpenSpiel's Kuhn and Leduc poker game trees. It compares 
 
 ## Claim status
 
-The benchmark and a candidate `frozen-v0.1` configuration are implemented, but the frozen run and versioned release are not complete. Numbers under `artifacts/pilot/` are development diagnostics, not résumé-ready results. No performance improvement should be cited from this repository before the [claim gate](docs/experiment_protocol.md#claim-gate) passes.
+The frozen v0.1 local evaluation and integrity gate passed. Remote CI and the versioned release are still pending. Numbers under `artifacts/pilot/` remain development diagnostics; only `artifacts/frozen-v0.1/` is claim-bearing.
 
 ## Evaluation contract
 
@@ -47,7 +47,24 @@ flowchart LR
     SO --> E
 ```
 
-## Frozen v0.1 candidate
+## Frozen v0.1 result
+
+Across **all four pre-specified game × risk-budget cells**, 50 opponent observations improved the safe policy's mean gain over its zero-observation prior by **38.0%–75.5%**. Every opponent-clustered paired 95% interval for the absolute change was above zero.
+
+| Game | Risk budget | Gain at 0 | Gain at 50 | Paired delta (95% CI) | Point change |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Kuhn | 0.05 | 0.02414 | 0.04237 | 0.01824 [0.00976, 0.02555] | +75.5% |
+| Kuhn | 0.20 | 0.09290 | 0.13579 | 0.04289 [0.01993, 0.06416] | +46.2% |
+| Leduc | 0.05 | 0.02223 | 0.03068 | 0.00846 [0.00320, 0.01366] | +38.0% |
+| Leduc | 0.20 | 0.08078 | 0.11962 | 0.03885 [0.02059, 0.05923] | +48.1% |
+
+The exact safety invariant had **0 / 768** violations for `safe_posterior_br` and **0 / 1,536** across both safe methods. The run contains 3,072 normalized rows over eight frozen opponent clusters, both seats, three seeds, four observation counts, two budgets, and two games; its benchmark phase took 363.97 seconds.
+
+![Gain versus opponent observations](artifacts/frozen-v0.1/observations.png)
+
+See the [frozen report](artifacts/frozen-v0.1/REPORT.md), [raw rows](artifacts/frozen-v0.1/results.csv), [integrity checks](artifacts/frozen-v0.1/integrity-validation.json), and [pre-run policy manifest](artifacts/frozen-v0.1/policy-manifest.json). The report includes all four cells, solver residuals, provenance, uncertainty, and limitations.
+
+## Frozen population
 
 `configs/frozen-v0.1.yaml` specifies two games, both seats, three random seeds, four observation budgets, two security budgets, and eight deterministic simulated evaluation opponents. The eight policies are fixed behavioral mixtures of aggressive, passive, loose, and tight archetype components. Their weights were sampled once from `Dirichlet(0.6, 0.6, 0.6, 0.6)` with NumPy seed `20260714` and are written explicitly in the config.
 
@@ -60,10 +77,7 @@ v0.1 uses `full-audit` observations from centralized simulator logs. A naive sho
 ```bash
 uv sync --extra dev
 make reproduce-small
-uv run strategic-bench smoke
-uv run strategic-bench manifest \
-  --config configs/frozen-v0.1.yaml \
-  --output artifacts/frozen-v0.1/policy-manifest.json
+git checkout frozen-v0.1-run
 uv run strategic-bench run \
   --config configs/frozen-v0.1.yaml \
   --output artifacts/frozen-v0.1
@@ -71,7 +85,7 @@ uv run strategic-bench summarize \
   --input artifacts/frozen-v0.1/results.csv
 ```
 
-`smoke` is deterministic and intended for CI. Solving Leduc and exactly auditing many response weights takes longer on CPU. The policy manifest must be committed before the claim-bearing run.
+`make reproduce-small` is the deterministic CI-scale path. `frozen-v0.1-run` identifies the clean, manifest-only commit used for the claim-bearing run; the later result commit is deliberately outside that provenance gate. Solving Leduc and exactly auditing many response weights takes longer on CPU.
 
 ## Development pilot
 

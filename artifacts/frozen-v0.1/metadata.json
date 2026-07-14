@@ -1,0 +1,1068 @@
+{
+  "benchmark_elapsed_seconds": 363.9677842920646,
+  "claim_gate_passed": false,
+  "clean_before_run": true,
+  "config": {
+    "actual_archetype_weight": 0.85,
+    "bootstrap_seed": 20260714,
+    "catalog_archetype_weight": 0.65,
+    "catalog_strength": 1.2,
+    "evaluation_opponents": {
+      "mix_01": {
+        "aggressive": 0.40133135,
+        "loose": 0.06380063,
+        "passive": 0.00955151,
+        "tight": 0.52531651
+      },
+      "mix_02": {
+        "aggressive": 0.00142192,
+        "loose": 0.80053514,
+        "passive": 0.08391637,
+        "tight": 0.11412657
+      },
+      "mix_03": {
+        "aggressive": 0.03367906,
+        "loose": 0.64956738,
+        "passive": 0.24968092,
+        "tight": 0.06707265
+      },
+      "mix_04": {
+        "aggressive": 0.18593557,
+        "loose": 0.36531302,
+        "passive": 0.02532511,
+        "tight": 0.4234263
+      },
+      "mix_05": {
+        "aggressive": 0.00036302,
+        "loose": 0.98041248,
+        "passive": 0.01511416,
+        "tight": 0.00411034
+      },
+      "mix_06": {
+        "aggressive": 0.43289623,
+        "loose": 0.38770564,
+        "passive": 0.12491658,
+        "tight": 0.05448154
+      },
+      "mix_07": {
+        "aggressive": 0.00075355,
+        "loose": 0.17294555,
+        "passive": 0.72358804,
+        "tight": 0.10271285
+      },
+      "mix_08": {
+        "aggressive": 0.17819848,
+        "loose": 0.21365086,
+        "passive": 0.59822915,
+        "tight": 0.00992151
+      }
+    },
+    "evaluation_population_dirichlet_alpha": 0.6,
+    "evaluation_population_seed": 20260714,
+    "games": {
+      "kuhn_poker": {
+        "cfr_iterations": 2000,
+        "observation_counts": [
+          0,
+          10,
+          25,
+          50
+        ]
+      },
+      "leduc_poker": {
+        "cfr_iterations": 250,
+        "observation_counts": [
+          0,
+          10,
+          25,
+          50
+        ]
+      }
+    },
+    "max_hands_per_observation": 10,
+    "observation_mode": "full-audit",
+    "opponents": [
+      "aggressive",
+      "passive",
+      "loose",
+      "tight"
+    ],
+    "posterior_prior": 1.0,
+    "risk_budgets": [
+      0.05,
+      0.2
+    ],
+    "run_status": "frozen-local-evaluation-v0.1",
+    "safe_search_audit_points": 33,
+    "safe_search_max_iterations": 10,
+    "safe_search_tolerance": 0.005,
+    "seeds": [
+      11,
+      23,
+      47
+    ]
+  },
+  "config_sha256": "d6ee4c978d2db189052ad0328b1d14379375b643be561f179cc1d33115a5355c",
+  "environment": {
+    "open_spiel": "2.0",
+    "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.12",
+    "strategic_agent_bench": "0.1.0"
+  },
+  "evaluation_opponents": {
+    "mix_01": {
+      "aggressive": 0.40133135,
+      "loose": 0.06380063,
+      "passive": 0.00955151,
+      "tight": 0.52531651
+    },
+    "mix_02": {
+      "aggressive": 0.00142192,
+      "loose": 0.80053514,
+      "passive": 0.08391637,
+      "tight": 0.11412657
+    },
+    "mix_03": {
+      "aggressive": 0.0336790596632094,
+      "loose": 0.6495673735043264,
+      "passive": 0.24968091750319085,
+      "tight": 0.06707264932927351
+    },
+    "mix_04": {
+      "aggressive": 0.18593557,
+      "loose": 0.36531302,
+      "passive": 0.02532511,
+      "tight": 0.4234263
+    },
+    "mix_05": {
+      "aggressive": 0.00036302,
+      "loose": 0.98041248,
+      "passive": 0.01511416,
+      "tight": 0.00411034
+    },
+    "mix_06": {
+      "aggressive": 0.4328962343289623,
+      "loose": 0.3877056438770564,
+      "passive": 0.1249165812491658,
+      "tight": 0.0544815405448154
+    },
+    "mix_07": {
+      "aggressive": 0.0007535500075355001,
+      "loose": 0.17294555172945553,
+      "passive": 0.7235880472358805,
+      "tight": 0.10271285102712852
+    },
+    "mix_08": {
+      "aggressive": 0.17819848,
+      "loose": 0.21365086,
+      "passive": 0.59822915,
+      "tight": 0.00992151
+    }
+  },
+  "games": {
+    "kuhn_poker": {
+      "cfr_exploitability": 4.3648619373365394e-05,
+      "cfr_iterations": 2000,
+      "cfr_nash_conv": 8.729723874673079e-05,
+      "observation_counts": [
+        0,
+        10,
+        25,
+        50
+      ],
+      "risk_budgets": [
+        0.05,
+        0.2
+      ]
+    },
+    "leduc_poker": {
+      "cfr_exploitability": 0.0031249432365077906,
+      "cfr_iterations": 250,
+      "cfr_nash_conv": 0.006249886473015581,
+      "observation_counts": [
+        0,
+        10,
+        25,
+        50
+      ],
+      "risk_budgets": [
+        0.05,
+        0.2
+      ]
+    }
+  },
+  "observation_audit": [
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 623,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 619,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 620,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 623,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 619,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 620,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 641,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 619,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 625,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 641,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 623,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 625,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 619,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 607,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 616,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 611,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 591,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 598,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 700,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 659,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 668,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 500,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 666,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 643,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 633,
+      "game": "kuhn_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 830,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 827,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 832,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 1175,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 1146,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 1169,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_01",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 893,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 918,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 900,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 1268,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 1276,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 1280,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_02",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 911,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 928,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 912,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 1279,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 1280,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 1309,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_03",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 841,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 861,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 866,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 1222,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 1172,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 1221,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_04",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 898,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 929,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 944,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 1284,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 1283,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 1322,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_05",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 900,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 899,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 918,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 1247,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 1250,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 1249,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_06",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 911,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 917,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 912,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 1324,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 1338,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 1355,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_07",
+      "seat": 1,
+      "seed": 47
+    },
+    {
+      "available_observations": 918,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 0,
+      "seed": 11
+    },
+    {
+      "available_observations": 919,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 0,
+      "seed": 23
+    },
+    {
+      "available_observations": 929,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 0,
+      "seed": 47
+    },
+    {
+      "available_observations": 1304,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 1,
+      "seed": 11
+    },
+    {
+      "available_observations": 1330,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 1,
+      "seed": 23
+    },
+    {
+      "available_observations": 1327,
+      "game": "leduc_poker",
+      "hands": 500,
+      "mode": "full-audit",
+      "opponent": "mix_08",
+      "seat": 1,
+      "seed": 47
+    }
+  ],
+  "row_count": 3072,
+  "run_head": "55086b26e7008824b26c052d081ea6742f0091e2",
+  "safe_search": {
+    "audit_points": 33,
+    "max_iterations": 10,
+    "tolerance": 0.005
+  },
+  "status": "frozen-local-evaluation-v0.1"
+}
